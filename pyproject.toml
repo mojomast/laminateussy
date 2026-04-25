@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laminateussy"
+version = "0.1.0"
+description = "Composite materials science for productivity architecture"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Ussyverse Tournament"}]
+license = {text = "MIT"}
+keywords = ["productivity", "planning", "composite-materials", "cli"]
+
+[project.scripts]
+laminate = "laminate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
